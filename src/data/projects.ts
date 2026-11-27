@@ -1,4 +1,4 @@
-export type Category = 'All' | 'GTA 6' | 'Watches' | 'Perfume' | 'Clothing' | 'Gym' | 'E-commerce' | 'Food' | 'Real Estate'
+export type Category = 'All' | 'GTA 6' | 'Watches' | 'Headphones' | 'Perfume' | 'Clothing' | 'Gym' | 'E-commerce' | 'Food' | 'Real Estate'
 
 export interface Project {
   slug: string
@@ -40,11 +40,11 @@ export const projects: Project[] = [
     slug: 'lumiere-parfums',
     brand: 'Luxury Fragrance & Beauty',
     category: 'Perfume',
-    result: 'Ice Wall Shatter Reveal',
+    result: 'Sensory Luxury Aesthetic',
     challenge: 'Translating invisible scent notes into a visual feeling of desire and prestige.',
-    whatWeMade: 'Dramatic cinematic reveal ad featuring an ice wall shatter effect with custom sound design.',
-    videoSrc: 'https://res.cloudinary.com/bn8grosa/video/upload/q_auto,f_auto/Ice_wall_shatters_revealing_perfume_6536f0de.mp4',
-    posterSrc: 'https://res.cloudinary.com/bn8grosa/video/upload/q_auto,f_auto/Ice_wall_shatters_revealing_perfume_6536f0de.jpg',
+    whatWeMade: 'Sensory visual ad concept evoking elegance, light reflections, and high-fashion pacing.',
+    videoSrc: '',
+    posterSrc: '/images/poster-perfume.svg',
     aspectRatio: '9/16',
   },
   {
@@ -83,12 +83,12 @@ export const projects: Project[] = [
   {
     slug: 'vertex-commerce',
     brand: 'Shopify & Tech Gadgets',
-    category: 'E-commerce',
-    result: 'Direct-Response Feature Demo',
-    challenge: 'Product images failing to demonstrate real-world utility and problem-solving value.',
-    whatWeMade: 'Short-form product demo concept with dynamic benefit callouts and clear CTA.',
-    videoSrc: '',
-    posterSrc: '/images/poster-ecommerce.svg',
+    category: 'Headphones',
+    result: 'Black Friday Viral Hook Reel',
+    challenge: 'Standing out during hyper-competitive holiday sales in fast-scrolling mobile feeds.',
+    whatWeMade: 'High-energy cinematic product reel with price-drop hook, narrative pacing, and clear CTA.',
+    videoSrc: 'https://res.cloudinary.com/bn8grosa/video/upload/q_auto,f_auto/v1795759743/Black_Friday_reel_v3_20261126215017.mp4',
+    posterSrc: 'https://res.cloudinary.com/bn8grosa/video/upload/q_auto,f_auto/v1795759743/Black_Friday_reel_v3_20261126215017.jpg',
     aspectRatio: '9/16',
   },
   {

@@ -3,7 +3,7 @@ import { useState } from 'react'
 import { projects, Category } from '@/data/projects'
 import PortfolioGrid from '@/components/ui/PortfolioGrid'
 
-const categories: Category[] = ['All', 'GTA 6', 'Watches', 'Perfume', 'Clothing', 'Gym', 'E-commerce', 'Food', 'Real Estate']
+const categories: Category[] = ['All', 'GTA 6', 'Watches', 'Headphones', 'Clothing', 'Gym', 'E-commerce', 'Food', 'Real Estate']
 
 export default function Portfolio() {
   const [activeCategory, setActiveCategory] = useState<Category>('All')

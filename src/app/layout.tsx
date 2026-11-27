@@ -57,7 +57,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
               url: 'https://maacreative.agency',
               logo: 'https://maacreative.agency/images/og-image.svg',
               description: 'We create scroll-stopping product ad videos for brands.',
-              email: 'maapakaging@gmail.com',
+              email: 'maacreative1@gmail.com',
               telephone: '+923017089301',
               sameAs: [
                 'https://www.instagram.com/social.creator1?mdxt=azRuNDV3bWR0d2xs',

@@ -5,7 +5,7 @@ import { useIntersectionObserver } from '@/hooks/useIntersectionObserver'
 export default function FinalCTA() {
   const { ref, isIntersecting } = useIntersectionObserver({ threshold: 0.3 })
   const whatsappNumber = process.env.NEXT_PUBLIC_WHATSAPP_NUMBER || '923017089301'
-  const email = process.env.NEXT_PUBLIC_CONTACT_EMAIL || 'maapakaging@gmail.com'
+  const email = process.env.NEXT_PUBLIC_CONTACT_EMAIL || 'maacreative1@gmail.com'
   const message = encodeURIComponent("Hi MAA Creative Studio! I'd like a free sample ad for my brand.")
 
   return (

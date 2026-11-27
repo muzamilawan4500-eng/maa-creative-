@@ -10,8 +10,8 @@
     "public_id": "jacket-assembly-snow-storm"
   },
   "cinematic-video-ad.mp4": {
-    "secure_url": "/videos/cinematic-video-ad.mp4",
-    "thumbnail_url": "/images/static-product-photo.jpeg",
-    "public_id": "cinematic-video-ad"
+    "secure_url": "https://res.cloudinary.com/bn8grosa/video/upload/q_auto,f_auto/v1795759743/Black_Friday_reel_v3_20261126215017.mp4",
+    "thumbnail_url": "/images/headphone-product-photo.png",
+    "public_id": "Black_Friday_reel_v3_20261126215017"
   }
 }

@@ -82,7 +82,7 @@ export default function BeforeAfter() {
               {/* Subtle studio backdrop */}
               <div className="absolute inset-0 bg-[radial-gradient(#1f1f1f_1px,transparent_1px)] [background-size:16px_16px] opacity-40" />
               <img
-                src="/images/static-product-photo.jpeg"
+                src="/images/headphone-product-photo.png"
                 alt="Before: Flat static product photo"
                 className="relative z-10 max-h-full max-w-full object-contain rounded-xl shadow-lg border border-neutral-800/80 transition-transform duration-500 group-hover:scale-105"
               />
@@ -124,7 +124,7 @@ export default function BeforeAfter() {
             <div className="relative overflow-hidden bg-[#050505] h-[420px] sm:h-[480px] md:h-[520px] flex items-center justify-center p-3 sm:p-4 group">
               {/* Subtle ambient video backdrop reflection */}
               <video
-                src="https://res.cloudinary.com/bn8grosa/video/upload/q_auto,f_auto/2026-11-05-112636218.mp4"
+                src="https://res.cloudinary.com/bn8grosa/video/upload/q_auto,f_auto/v1795759743/Black_Friday_reel_v3_20261126215017.mp4"
                 aria-hidden="true"
                 muted
                 loop
@@ -143,8 +143,8 @@ export default function BeforeAfter() {
               >
                 <video
                   ref={videoRef}
-                  src="https://res.cloudinary.com/bn8grosa/video/upload/q_auto,f_auto/2026-11-05-112636218.mp4"
-                  poster="https://res.cloudinary.com/bn8grosa/video/upload/q_auto,f_auto/2026-11-05-112636218.jpg"
+                  src="https://res.cloudinary.com/bn8grosa/video/upload/q_auto,f_auto/v1795759743/Black_Friday_reel_v3_20261126215017.mp4"
+                  poster="https://res.cloudinary.com/bn8grosa/video/upload/q_auto,f_auto/v1795759743/Black_Friday_reel_v3_20261126215017.jpg"
                   autoPlay
                   muted
                   loop

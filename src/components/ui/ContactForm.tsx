@@ -57,7 +57,7 @@ export default function ContactForm() {
         const body = encodeURIComponent(
           `Name: ${formData.name}\nBrand: ${formData.brand}\nEmail: ${formData.email}\nWhatsApp: ${formData.whatsapp}\nCategory: ${formData.category}\n\n${formData.message}`
         )
-        const email = process.env.NEXT_PUBLIC_CONTACT_EMAIL || 'maapakaging@gmail.com'
+        const email = process.env.NEXT_PUBLIC_CONTACT_EMAIL || 'maacreative1@gmail.com'
         window.location.href = `mailto:${email}?subject=${sub}&body=${body}`
         setStatus('success')
       }

@@ -31,7 +31,7 @@ const socialLinks = [
 ]
 
 export default function Footer() {
-  const email = process.env.NEXT_PUBLIC_CONTACT_EMAIL || 'maapakaging@gmail.com'
+  const email = process.env.NEXT_PUBLIC_CONTACT_EMAIL || 'maacreative1@gmail.com'
 
   return (
     <footer className="bg-[#0A0A0A] border-t border-[#D4AF37]/30 pt-16 pb-10">
@@ -47,7 +47,7 @@ export default function Footer() {
               More Views. More Engagement. More Sales.
             </p>
             <p className="text-neutral-400 text-xs">
-              Specialized video production for Clothing, Gym, Shopify, Restaurants, Perfume, and Real Estate.
+              Specialized video production for Clothing, Gym, Shopify, Restaurants, Headphones, and Real Estate.
             </p>
           </div>
 
