@@ -81,15 +81,11 @@ export default function VideoCard({ project, onClick }: VideoCardProps) {
   }
 
   const categoryBadges: Record<string, string> = {
+    Beauty: 'bg-pink-950/80 text-pink-300 border-pink-800/50',
     'GTA 6': 'bg-fuchsia-950/80 text-fuchsia-300 border-fuchsia-800/50',
     Watches: 'bg-amber-950/80 text-amber-300 border-amber-800/50',
     Headphones: 'bg-cyan-950/80 text-cyan-300 border-cyan-800/50',
     Clothing: 'bg-purple-950/80 text-purple-300 border-purple-800/50',
-    Gym: 'bg-blue-950/80 text-blue-300 border-blue-800/50',
-    'E-commerce': 'bg-emerald-950/80 text-emerald-300 border-emerald-800/50',
-    Food: 'bg-orange-950/80 text-orange-300 border-orange-800/50',
-    Perfume: 'bg-pink-950/80 text-pink-300 border-pink-800/50',
-    'Real Estate': 'bg-yellow-950/80 text-yellow-300 border-yellow-800/50',
   }
 
   const isWide = project.aspectRatio === '16/9'

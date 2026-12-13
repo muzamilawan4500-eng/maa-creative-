@@ -14,7 +14,7 @@ interface FormErrors {
   [key: string]: string
 }
 
-const categories = ['Clothing', 'Gym', 'E-commerce', 'Food & Restaurant', 'Perfume', 'Salon', 'Real Estate', 'Other']
+const categories = ['Beauty & Serum', 'Clothing', 'Watches', 'Headphones', 'E-commerce', 'Gaming / 3D', 'Food & Restaurant', 'Real Estate', 'Other']
 
 export default function ContactForm() {
   const [formData, setFormData] = useState<FormData>({

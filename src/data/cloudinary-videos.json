@@ -1,17 +1,22 @@
 {
   "hero-showreel.mp4": {
-    "secure_url": "/videos/hero-showreel.mp4",
-    "thumbnail_url": "/images/hero-poster.svg",
-    "public_id": "hero-showreel"
+    "secure_url": "https://res.cloudinary.com/bn8grosa/video/upload/q_auto,f_auto/Luxury_watch_film_creation_1080p_20261024031446.mp4",
+    "thumbnail_url": "https://res.cloudinary.com/bn8grosa/video/upload/q_auto,f_auto/Luxury_watch_film_creation_1080p_20261024031446.jpg",
+    "public_id": "Luxury_watch_film_creation_1080p_20261024031446"
   },
   "jacket-assembly-snow-storm.mp4": {
-    "secure_url": "/videos/jacket-assembly-snow-storm.mp4",
-    "thumbnail_url": "/images/poster-clothing.svg",
-    "public_id": "jacket-assembly-snow-storm"
+    "secure_url": "https://res.cloudinary.com/bn8grosa/video/upload/q_auto,f_auto/Jacket_assembly_in_snow_storm_20261026023031.mp4",
+    "thumbnail_url": "https://res.cloudinary.com/bn8grosa/video/upload/q_auto,f_auto/Jacket_assembly_in_snow_storm_20261026023031.jpg",
+    "public_id": "Jacket_assembly_in_snow_storm_20261026023031"
   },
   "cinematic-video-ad.mp4": {
     "secure_url": "https://res.cloudinary.com/bn8grosa/video/upload/q_auto,f_auto/v1795759743/Black_Friday_reel_v3_20261126215017.mp4",
     "thumbnail_url": "/images/headphone-product-photo.png",
     "public_id": "Black_Friday_reel_v3_20261126215017"
+  },
+  "beauty-serum-ad.mp4": {
+    "secure_url": "https://res.cloudinary.com/bn8grosa/video/upload/q_auto,f_auto/v1797156657/WhatsApp_Video_2026-12-13_at_2.09.10_AM.mp4",
+    "thumbnail_url": "https://res.cloudinary.com/bn8grosa/video/upload/q_auto,f_auto/v1797156657/WhatsApp_Video_2026-12-13_at_2.09.10_AM.jpg",
+    "public_id": "WhatsApp_Video_2026-12-13_at_2.09.10_AM"
   }
 }

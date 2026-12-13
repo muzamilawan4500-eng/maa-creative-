@@ -1,4 +1,4 @@
-export type Category = 'All' | 'GTA 6' | 'Watches' | 'Headphones' | 'Perfume' | 'Clothing' | 'Gym' | 'E-commerce' | 'Food' | 'Real Estate'
+export type Category = 'All' | 'Beauty' | 'GTA 6' | 'Watches' | 'Headphones' | 'Clothing'
 
 export interface Project {
   slug: string
@@ -14,6 +14,17 @@ export interface Project {
 }
 
 export const projects: Project[] = [
+  {
+    slug: 'beauty-serum',
+    brand: 'Luxury Serum & Skincare',
+    category: 'Beauty',
+    result: 'Cinematic Serum Glow Hook',
+    challenge: 'Capturing delicate skincare serum textures and glowing radiance within the first 3 seconds on fast-scrolling mobile feeds.',
+    whatWeMade: 'Sensory vertical serum product ad highlighting liquid texture, luxury beauty lighting, and conversion-focused pacing.',
+    videoSrc: 'https://res.cloudinary.com/bn8grosa/video/upload/q_auto,f_auto/v1797156657/WhatsApp_Video_2026-12-13_at_2.09.10_AM.mp4',
+    posterSrc: 'https://res.cloudinary.com/bn8grosa/video/upload/q_auto,f_auto/v1797156657/WhatsApp_Video_2026-12-13_at_2.09.10_AM.jpg',
+    aspectRatio: '9/16',
+  },
   {
     slug: 'gta-6-creativity',
     brand: 'GTA 6 Creativity & Gaming Reel',
@@ -37,50 +48,6 @@ export const projects: Project[] = [
     aspectRatio: '9/16',
   },
   {
-    slug: 'lumiere-parfums',
-    brand: 'Luxury Fragrance & Beauty',
-    category: 'Perfume',
-    result: 'Sensory Luxury Aesthetic',
-    challenge: 'Translating invisible scent notes into a visual feeling of desire and prestige.',
-    whatWeMade: 'Sensory visual ad concept evoking elegance, light reflections, and high-fashion pacing.',
-    videoSrc: '',
-    posterSrc: '/images/poster-perfume.svg',
-    aspectRatio: '9/16',
-  },
-  {
-    slug: 'urban-threads',
-    brand: 'Streetwear & Outerwear',
-    category: 'Clothing',
-    result: 'Snow Storm Assembly Hook',
-    challenge: 'Grabbing instant attention for apparel in crowded, fast-scrolling social feeds.',
-    whatWeMade: 'Cinematic jacket assembly ad video in a dramatic snow storm with custom sound design.',
-    videoSrc: 'https://res.cloudinary.com/bn8grosa/video/upload/q_auto,f_auto/Jacket_assembly_in_snow_storm_20261026023031.mp4',
-    posterSrc: 'https://res.cloudinary.com/bn8grosa/video/upload/q_auto,f_auto/Jacket_assembly_in_snow_storm_20261026023031.jpg',
-    aspectRatio: '9/16',
-  },
-  {
-    slug: 'ironpeak-fitness',
-    brand: 'Gym & Athletic Gear',
-    category: 'Gym',
-    result: 'High-Energy Pacing & Beats',
-    challenge: 'Standard workout clips failing to convey product durability and workout intensity.',
-    whatWeMade: 'Dynamic rhythm-cut showcase featuring athlete motion, heavy beats, and bold typography.',
-    videoSrc: '',
-    posterSrc: '/images/poster-gym.svg',
-    aspectRatio: '9/16',
-  },
-  {
-    slug: 'saveur-cafe',
-    brand: 'Café & Culinary Promo',
-    category: 'Food',
-    result: 'Appetite Appeal & Slow-Mo',
-    challenge: 'Static menu photos failing to drive emotional cravings on TikTok & Instagram.',
-    whatWeMade: 'Sensory macro food reel concept engineered with sizzle audio and appetite-driven color grading.',
-    videoSrc: '',
-    posterSrc: '/images/poster-food.svg',
-    aspectRatio: '9/16',
-  },
-  {
     slug: 'vertex-commerce',
     brand: 'Shopify & Tech Gadgets',
     category: 'Headphones',
@@ -92,14 +59,14 @@ export const projects: Project[] = [
     aspectRatio: '9/16',
   },
   {
-    slug: 'golden-key-realty',
-    brand: 'Architectural & Real Estate',
-    category: 'Real Estate',
-    result: 'Smooth Cinematic Walkthrough',
-    challenge: 'Flat listing photos failing to convey scale, light, and luxury atmosphere.',
-    whatWeMade: 'Cinematic walkthrough highlight concept designed to capture high-intent property inquiries.',
-    videoSrc: '',
-    posterSrc: '/images/poster-realestate.svg',
+    slug: 'urban-threads',
+    brand: 'Streetwear & Outerwear',
+    category: 'Clothing',
+    result: 'Snow Storm Assembly Hook',
+    challenge: 'Grabbing instant attention for apparel in crowded, fast-scrolling social feeds.',
+    whatWeMade: 'Cinematic jacket assembly ad video in a dramatic snow storm with custom sound design.',
+    videoSrc: 'https://res.cloudinary.com/bn8grosa/video/upload/q_auto,f_auto/Jacket_assembly_in_snow_storm_20261026023031.mp4',
+    posterSrc: 'https://res.cloudinary.com/bn8grosa/video/upload/q_auto,f_auto/Jacket_assembly_in_snow_storm_20261026023031.jpg',
     aspectRatio: '9/16',
   },
 ]

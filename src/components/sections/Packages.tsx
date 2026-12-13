@@ -4,6 +4,7 @@ import PricingCard from '@/components/ui/PricingCard'
 export default function Packages() {
   const whatsappNumber = process.env.NEXT_PUBLIC_WHATSAPP_NUMBER || '923017089301'
   const freeSampleHref = `https://wa.me/${whatsappNumber}?text=${encodeURIComponent("Hi MAA Creative Studio! I would like to request a free sample hook for my product.")}`
+  const bulkBonusHref = `https://wa.me/${whatsappNumber}?text=${encodeURIComponent("Hi MAA Creative Studio! I want to create more than 5 video ads and claim 1 free ad.")}`
 
   return (
     <section id="packages" className="py-24 bg-[#060606] relative">
@@ -38,11 +39,32 @@ export default function Packages() {
         </div>
 
         {/* Pricing Cards Grid */}
-        <div className="grid grid-cols-1 md:grid-cols-3 gap-8 items-start">
+        <div className="grid grid-cols-1 md:grid-cols-3 gap-8 items-stretch">
           {packages.map(pkg => <PricingCard key={pkg.id} pkg={pkg} />)}
         </div>
 
-        <p className="text-center text-[#6B7280] text-sm mt-10">
+        {/* Special Bonus Banner for >5 Ads */}
+        <div className="max-w-3xl mx-auto mt-10 p-4 sm:p-5 rounded-2xl bg-gradient-to-r from-[#1c1705] via-[#121212] to-[#1c1705] border border-[#D4AF37]/40 flex flex-col sm:flex-row items-center justify-between gap-4 text-center sm:text-left shadow-[0_0_25px_rgba(212,175,55,0.1)]">
+          <div className="flex items-center gap-3.5">
+            <span className="w-10 h-10 rounded-full bg-[#D4AF37]/20 border border-[#D4AF37]/40 flex items-center justify-center text-xl shrink-0">
+              🎬
+            </span>
+            <div>
+              <p className="text-white text-sm font-bold">Bonus Offer: Create More Than 5 Ads &amp; Get 1 FREE!</p>
+              <p className="text-[#D4AF37] text-xs mt-0.5">Order more than 5 video ads for your campaign and we will create 1 extra ad completely free.</p>
+            </div>
+          </div>
+          <a
+            href={bulkBonusHref}
+            target="_blank"
+            rel="noopener noreferrer"
+            className="shrink-0 border border-[#D4AF37] text-[#D4AF37] hover:bg-[#D4AF37] hover:text-black text-xs font-bold px-5 py-2.5 rounded-full transition-all"
+          >
+            Claim 1 Free Ad →
+          </a>
+        </div>
+
+        <p className="text-center text-[#6B7280] text-sm mt-8">
           Have custom requirements, bulk volume, or a specific budget?{' '}
           <a href={freeSampleHref} target="_blank" rel="noopener noreferrer" className="text-[#D4AF37] hover:underline font-medium">
             Message us on WhatsApp

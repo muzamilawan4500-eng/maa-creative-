@@ -13,7 +13,7 @@ export default function PricingCard({ pkg }: PricingCardProps) {
 
   return (
     <motion.div
-      className={`relative rounded-2xl p-8 flex flex-col border transition-all duration-300 ${
+      className={`relative rounded-2xl p-8 flex flex-col h-full border transition-all duration-300 ${
         pkg.featured
           ? 'bg-gradient-to-b from-[#1a1500] to-[#111111] border-[#D4AF37] shadow-[0_0_30px_rgba(212,175,55,0.2)]'
           : 'bg-[#111111] border-[#1F1F1F] hover:border-[#D4AF37]/50'
@@ -31,7 +31,12 @@ export default function PricingCard({ pkg }: PricingCardProps) {
 
       <div className="mb-6">
         <h3 className="text-xl font-bold font-playfair text-white mb-2">{pkg.name}</h3>
-        <div className="flex items-baseline gap-1">
+        <div className="flex items-baseline gap-2 flex-wrap">
+          {pkg.originalPrice && (
+            <span className="text-[#6B7280] text-lg font-playfair line-through">
+              {pkg.originalPrice}
+            </span>
+          )}
           <span className={`text-4xl font-bold font-playfair ${pkg.featured ? 'text-[#D4AF37]' : 'text-white'}`}>
             {pkg.price}
           </span>
